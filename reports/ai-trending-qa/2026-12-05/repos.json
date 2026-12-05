@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-05",
+  "since": "daily",
+  "top": 25,
+  "ai_top": 6,
+  "language": "",
+  "repos": [
+    {
+      "full_name": "mattpocock/skills",
+      "html_url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "topics": [],
+      "stargazers_count": 339807,
+      "forks_count": 28767,
+      "open_issues_count": 248,
+      "arch_category": "AI Agent / 编排框架",
+      "features": [
+        "Skills for Real Engineers. Straight from my .agents directory.",
+        "Ask you which issue tracker you want to use (GitHub, GitLab, local files, or anything else you describe)",
+        "Ask you what labels you apply to tickets when you triage them (`/triage` uses labels)",
+        "Ask you where you want to save any docs we create",
+        "`/grill-me` - for non-code uses",
+        "`/grill-with-docs` - same as `/grill-me`, but adds more goodies (see below)"
+      ],
+      "readme_excerpt": "<p>\n  <a href=\"https://www.aihero.dev/s/skills-newsletter\">\n    <picture>\n      <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://res.cloudinary.com/total-typescript/image/upload/v1777382277/skills-repo-dark_2x.png\">\n      <source media=\"(prefers-color-scheme: light)\" srcset=\"https://res.cloudinary.com/total-typescript/image/upload/v1777382277/skill-repo-light_2x.png\">\n      <img alt=\"Skills\" src=\"https://res.cloudinary.com/total-typescript/image/upload/v1777382277/skill-repo-light_2x.png\" width=\"369\">\n    </picture>\n  </a>\n</p>\n\n# Skills For Real Engineers\n\n[![skills.sh](https://skills.sh/b/mattpocock/skills)](https://skills.sh/mattpocock/skills)\n\nMy agent skills that I use every day to do real engineering - not vibe coding.\n\nDeveloping real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while doing so, they take away your control and make bugs in the process hard to resolve.\n\nThese skills are designed to be small, easy to adapt, and composable. They work with any model. They're based on decades of engineering experience. Hack around with them. Make them your own. Enjoy.\n\nIf you want to keep up with changes to these ",
+      "_meta_source": "api"
+    },
+    {
+      "full_name": "thesysdev/openui",
+      "html_url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "topics": [
+        "ag-ui",
+        "agent",
+        "agents",
+        "ai",
+        "generative-ui",
+        "javascript",
+        "langchain",
+        "llm",
+        "mastra",
+        "react"
+      ],
+      "stargazers_count": 17460,
+      "forks_count": 1231,
+      "open_issues_count": 227,
+      "arch_category": "AI Agent / 编排框架",
+      "features": [
+        "The Open Standard for Generative UI",
+        "**OpenUI Lang** - A compact language for structured UI generation designed for streaming output.",
+        "**Built-in component libraries** - Charts, forms, tables, layouts, and more, ready to use or extend.",
+        "**Prompt generation from your component library** - Generate model instructions directly from the components you allow.",
+        "**Streaming renderer** - Parse and render model output progressively in React, Vue, Svelte, or Angular as tokens arrive.",
+        "**Chat and app surfaces** - Use the same foundation for assistants, copilots, and broader interactive product flows."
+      ],
+      "readme_excerpt": "<div align=\"center\">\n\n<a href=\"https://www.openui.com\" target=\"_blank\" rel=\"noopener noreferrer\">\n  <img \n    src=\"./assets/banner.png\" \n    alt=\"OpenUI - The Open Standard for Generative UI\" \n    width=\"100%\" \n    style=\"cursor: pointer;\"\n  >\n</a>\n\n# OpenUI - The Open Standard for Generative UI\n\n<p align=\"center\">\n  <a href=\"https://github.com/thesysdev/openui/actions/workflows/build-js.yml\"><img alt=\"Build\" src=\"https://github.com/thesysdev/openui/actions/workflows/build-js.yml/badge.svg\"></a>\n  <a href=\"./LICENSE\"><img alt=\"License: MIT\" src=\"https://img.shields.io/badge/License-MIT-blue.svg\"></a>\n  <a href=\"https://discord.com/invite/Pbv5PsqUSv\"><img alt=\"Discord\" src=\"https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fdiscord.com%2Fapi%2Fv10%2Finvites%2FPbv5PsqUSv%3Fwith_counts%3Dtrue&query=%24.approximate_presence_count&label=Discord&suffix=%20online&logo=discord&logoColor=white&color=5865F2\"></a>\n</p>\n\n<a href=\"https://trendshift.io/repositories/22357\" target=\"_blank\"><img src=\"https://trendshift.io/api/badge/repositories/22357\" alt=\"thesysdev%2Fopenui | Trendshift\" style=\"width: 250px; height: 55px;\" width=\"250\" height=\"55\"/></a>\n\n</div>\n\nOpenUI is a full-stack, fr",
+      "_meta_source": "api"
+    },
+    {
+      "full_name": "ravindu644/Droidspaces-OSS",
+      "html_url": "https://github.com/ravindu644/Droidspaces-OSS",
+      "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "containerization",
+        "docker",
+        "droidspaces",
+        "kernelsu",
+        "lxc",
+        "namespaces",
+        "rooting"
+      ],
+      "stargazers_count": 3197,
+      "forks_count": 398,
+      "open_issues_count": 5,
+      "arch_category": "应用层 / UI",
+      "features": [
+        "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+        "**A real Linux system, not a chroot, not PRoot, not a virtual machine.** Ubuntu, Debian, Fedora, Arch, Alpine, NixOS, OpenWrt and more boot with their own init as PID 1. Services, timers, `reboot` from inside the container, all of it works.",
+        "**Networking that works out of the box.** NAT mode gives every container its own address and internet, with no setup. Gateway mode routes containers through a router container such as OpenWrt, and macvlan puts one straight on your wired LAN.",
+        "**A desktop on your phone.** Anland or Termux:X11 for the display, VirGL or Qualcomm's Turnip for the GPU, and PulseAudio for sound. The display, VirGL and sound servers start with the container.",
+        "**Containers inside containers.** Docker and Podman run inside a container, and **Allow Sandboxing** lets rootless Docker and Podman, Flatpak and bwrap build their own sandboxes too.",
+        "**Hardware when you want it.** One toggle gives a container the real `/dev`: GPU, USB and block devices. The same binary runs on Linux for x86_64, aarch64, armhf, x86 and riscv64."
+      ],
+      "readme_excerpt": "English | [简体中文](./Documentation/zh-CN/README.md)\n\n<img src=\"Documentation/resources/readme/hero.png\" alt=\"Real Linux on Android, systemd and all. Droidspaces runs full Linux distributions directly on your phone's own kernel.\" width=\"100%\">\n\n[![Latest release](https://img.shields.io/github/v/release/ravindu644/Droidspaces-OSS?label=Release&style=for-the-badge)](https://github.com/ravindu644/Droidspaces-OSS/releases/latest)\n[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg?style=for-the-badge)](./LICENSE)\n[![Website](https://img.shields.io/badge/Website-droidspaces.org-1F6FEB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.droidspaces.org)\n[![Telegram channel](https://img.shields.io/badge/Telegram-Channel-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Droidspaces)\n\n# Droidspaces\n\nDroidspaces runs full Linux distributions as containers on a rooted Android phone or a Linux PC. Each container boots its own init system, whether systemd, OpenRC or any other, on the host's kernel.\n\n**There is no emulation and no virtual machine**, so programs run at native speed. One static binary of about 450 KB does all of it, and the An",
+      "_meta_source": "api"
+    },
+    {
+      "full_name": "BitterSecurity/Decepticon",
+      "html_url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "topics": [
+        "agent",
+        "ai",
+        "ai-penetration-testing",
+        "autonomous-exploit-testing",
+        "cybersecurity",
+        "generative-ai",
+        "hacking",
+        "langchain",
+        "langgraph",
+        "llm",
+        "pentest",
+        "pentesting"
+      ],
+      "stargazers_count": 7328,
+      "forks_count": 1484,
+      "open_issues_count": 13,
+      "arch_category": "AI Agent / 编排框架",
+      "features": [
+        "Autonomous Hacking Agent for Red Team"
+      ],
+      "readme_excerpt": "[![English](https://img.shields.io/badge/Language-English-blue?style=for-the-badge)](README.md)\n[![한국어](https://img.shields.io/badge/Language-한국어-red?style=for-the-badge)](README_KO.md)\n\n<div align=\"center\">\n  <img src=\"assets/logo_banner.png\" alt=\"Decepticon Logo\">\n</div>\n\n<h1 align=\"center\">Decepticon — Autonomous Red Team Agent</h1>\n\n<p align=\"center\"><i>\"Another AI hacker? Let us guess — it runs nmap and writes a report.\"</i></p>\n\n<div align=\"center\">\n\n<a href=\"https://trendshift.io/repositories/15987?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-15987\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/repositories/15987\" alt=\"BitterSecurity%2FDecepticon | Trendshift\" width=\"250\" height=\"55\"/></a>\n<a href=\"https://trendshift.io/repositories/15987?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-15987\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/trendshift/repositories/15987/daily?language=Python\" alt=\"BitterSecurity%2FDecepticon | Trendshift\" width=\"250\" height=\"55\"/></a>\n\n<br/>\n\n<a href=\"https://github.com/BitterSecurity/Decepticon/bl",
+      "_meta_source": "api"
+    },
+    {
+      "full_name": "Infisical/infisical",
+      "html_url": "https://github.com/Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "topics": [
+        "acme",
+        "agents",
+        "ai-agents",
+        "certificate-management",
+        "devsecops",
+        "environment-variables",
+        "kubernetes",
+        "open-source",
+        "pam",
+        "pki",
+        "postgres",
+        "private-ca",
+        "privileged-access-management",
+        "secret-management",
+        "secret-manager",
+        "secrets",
+        "secrets-management",
+        "security",
+        "security-tools",
+        "vault"
+      ],
+      "stargazers_count": 31502,
+      "forks_count": 2616,
+      "open_issues_count": 889,
+      "arch_category": "AI Agent / 编排框架",
+      "features": [
+        "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+        "**Dashboard（https://infisical.com/docs/documentation/platform/project）**: Manage secrets across projects and environments (e.g. development, production, etc.) through a user-friendly interface.",
+        "**Secret Syncs（https://infisical.com/docs/integrations/secret-syncs/overview）**: Sync secrets to platforms like GitHub（https://infisical.com/docs/integrations/secret-syncs/github）, Vercel（https://infisical.com/docs/integrations/secret-syncs/vercel）, AWS（https://infisical.com/docs/integrations/secret-syncs/aws-secrets-manager）, and use tools like Terraform（https://infisical.com/docs/integrations/frameworks/terraform）, Ansible（https://infisical.com/docs/integrations/platforms/ansible）, and more.",
+        "**Secret versioning（https://infisical.com/docs/documentation/platform/secret-versioning）** and **Point-in-Time Recovery（https://infisical.com/docs/documentation/platform/pit-recovery）**: Keep track of every secret and project state; roll back when needed.",
+        "**Secret Rotation（https://infisical.com/docs/documentation/platform/secret-rotation/overview）**: Rotate secrets at regular intervals for services like PostgreSQL（https://infisical.com/docs/documentation/platform/secret-rotation/postgres-credentials）, MySQL（https://infisical.com/docs/documentation/platform/secret-rotation/mysql-credentials）, AWS IAM（https://infisical.com/docs/documentation/platform/secret-rotation/aws-iam-user-secret）, and more.",
+        "**Dynamic Secrets（https://infisical.com/docs/documentation/platform/dynamic-secrets/overview）**: Generate ephemeral secrets on-demand for services like PostgreSQL（https://infisical.com/docs/documentation/platform/dynamic-secrets/postgresql）, MySQL（https://infisical.com/docs/documentation/platform/dynamic-secrets/mysql）, RabbitMQ（https://infisical.com/docs/documentation/platform/dynamic-secrets/rabbit-mq）, and more."
+      ],
+      "readme_excerpt": "<h1 align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"/img/logoname-white.svg\">\n    <img width=\"300\" src=\"/img/logoname-black.svg\" alt=\"infisical\">\n  </picture>\n</h1>\n<p align=\"center\">\n  <p align=\"center\"><b>The open-source security infrastructure platform</b>: Manage secrets, certificates, keys, privileged access, and AI agent access in one platform.</p>\n</p>\n\n<h4 align=\"center\">\n  <a href=\"https://community.infisical.com/\">Community</a> |\n  <a href=\"https://infisical.com/\">Infisical Cloud</a> |\n  <a href=\"https://infisical.com/docs/self-hosting/overview\">Self-Hosting</a> |\n  <a href=\"https://infisical.com/docs/documentation/getting-started/introduction\">Docs</a> |\n  <a href=\"https://www.infisical.com\">Website</a> |\n  <a href=\"https://x.com/infisical\">X</a> |\n  <a href=\"https://infisical.com/careers\">Hiring (Remote/SF)</a>\n</h4>\n\n<h4 align=\"center\">\n  <a href=\"https://github.com/Infisical/infisical/blob/main/LICENSE\">\n    <img src=\"https://img.shields.io/badge/license-MIT-blue.svg\" alt=\"Infisical is released under the MIT license.\" />\n  </a>\n  <a href=\"https://github.com/Infisical/infisical/releases\">\n    <img src=\"https://img.shields.io/github/",
+      "_meta_source": "api"
+    },
+    {
+      "full_name": "ChromeDevTools/chrome-devtools-mcp",
+      "html_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "topics": [
+        "browser",
+        "chrome",
+        "chrome-devtools",
+        "debugging",
+        "devtools",
+        "mcp",
+        "mcp-server",
+        "puppeteer"
+      ],
+      "stargazers_count": 60707,
+      "forks_count": 4947,
+      "open_issues_count": 77,
+      "arch_category": "AI Agent / 编排框架",
+      "features": [
+        "Chrome DevTools for coding agents",
+        "**Get performance insights**: Uses [Chrome",
+        "**Advanced browser debugging**: Analyze network requests, take screenshots and",
+        "**Reliable automation**. Uses",
+        "Node.js（https://nodejs.org/） LTS（https://github.com/nodejs/Release#release-schedule） version.",
+        "Chrome（https://www.google.com/chrome/） current stable version or newer."
+      ],
+      "readme_excerpt": "# Chrome DevTools for agents\n\n[![npm chrome-devtools-mcp package](https://img.shields.io/npm/v/chrome-devtools-mcp.svg)](https://npmjs.org/package/chrome-devtools-mcp)\n\nChrome DevTools for agents (`chrome-devtools-mcp`) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot)\ncontrol and inspect a live Chrome browser. It is available as a\nModel-Context-Protocol (MCP) server and as a [CLI][cli]. Both give your AI\ncoding assistant access to the full power of Chrome DevTools for reliable\nautomation, in-depth debugging, and performance analysis.\n\n[Tool reference][tool-reference] | [CLI][cli] | [Skills][skills] | [Changelog][changelog] | [Contributing][contributing] | [Troubleshooting][troubleshooting] | [Design Principles][design-principles]\n\n## Key features\n\n- **Get performance insights**: Uses [Chrome\n  DevTools](https://github.com/ChromeDevTools/devtools-frontend) to record\n  traces and extract actionable performance insights.\n- **Advanced browser debugging**: Analyze network requests, take screenshots and\n  check browser console messages (with source-mapped stack traces).\n- **Reliable automation**. Uses\n  [puppeteer](https://github.com/puppeteer/puppeteer) to automat",
+      "_meta_source": "api"
+    }
+  ]
+}
