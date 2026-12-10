@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-10",
+  "since": "daily",
+  "top": 25,
+  "ai_top": 6,
+  "language": "",
+  "repos": [
+    {
+      "full_name": "langbot-app/LangBot",
+      "html_url": "https://github.com/langbot-app/LangBot",
+      "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "language": "Python",
+      "topics": [
+        "agent",
+        "coze",
+        "deepseek",
+        "dify",
+        "dingtalk",
+        "discord",
+        "feishu",
+        "kook",
+        "langbot",
+        "lark",
+        "line",
+        "llm",
+        "n8n",
+        "ollama",
+        "openai",
+        "plugins",
+        "qq",
+        "rag",
+        "telegram",
+        "wechat"
+      ],
+      "stargazers_count": 21267,
+      "forks_count": 1988,
+      "open_issues_count": 68,
+      "arch_category": "AI Agent / 编排框架",
+      "features": [
+        "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+        "**AI Conversations & Agents** — Multi-turn dialogues, tool calling, multi-modal support, streaming output. Built-in RAG (knowledge base) with deep integration to Dify（https://dify.ai）, Coze（https://coze.com）, n8n（https://n8n.io）, Langflow（https://langflow.org）, Deerflow（https://deerflow.tech）, Weknora（https://weknora.weixin.qq.com）.",
+        "**Workflows (Beta)** — Arrange fixed steps on a visual canvas: start from a message, command, schedule, platform event or webhook, then classify, call a model, Agent or API, store data and reply. Describe it in one sentence and the Workspace assistant builds it on the canvas, tests it and switches it on for you. Learn more（https://langbot.app/docs/en/usage/workflows）",
+        "**Universal IM Platform Support** — One codebase for Discord, Telegram, Slack, LINE, QQ, WeChat, WeCom, Lark, DingTalk, KOOK.",
+        "**Production-Ready** — Access control, rate limiting, sensitive word filtering, comprehensive monitoring, and exception handling. Trusted by enterprises.",
+        "**Plugin Ecosystem** — Hundreds of plugins, event-driven architecture, component extensions, and MCP protocol（https://modelcontextprotocol.io/） support."
+      ],
+      "readme_excerpt": "<p align=\"center\">\n<a href=\"https://langbot.app\">\n<img width=\"130\" src=\"res/logo-blue.png\" alt=\"LangBot\"/>\n</a>\n\n<div align=\"center\">\n\n<a href=\"https://www.producthunt.com/products/langbot/launches/langbot?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-langbot\" target=\"_blank\" rel=\"noopener noreferrer\"><img alt=\"LangBot - Easy-to-use global IM bot platform designed for the LLM era | Product Hunt\" width=\"250\" height=\"54\" src=\"https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=979554&amp;theme=light&amp;t=1782822143403\"></a>\n\n<h3>Production-grade platform for building agentic IM bots.</h3>\n<h4>Quickly build, debug, and ship AI bots to Slack, Discord, Telegram, WeChat, and more.</h4>\n\nEnglish / [简体中文](README_CN.md) / [繁體中文](README_TW.md) / [日本語](README_JP.md) / [Español](README_ES.md) / [Français](README_FR.md) / [한국어](README_KO.md) / [Русский](README_RU.md) / [Tiếng Việt](README_VI.md)\n\n[![Discord](https://img.shields.io/discord/1335141740050649118?logo=discord&labelColor=%20%235462eb&logoColor=%20%23f5f5f5&color=%20%235462eb)](https://discord.gg/wdNEHETs87)\n[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.c",
+      "_meta_source": "api"
+    },
+    {
+      "full_name": "magnitudedev/magnitude",
+      "html_url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "topics": [],
+      "stargazers_count": 15853,
+      "forks_count": 1309,
+      "open_issues_count": 126,
+      "arch_category": "AI Agent / 编排框架",
+      "features": [
+        "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+        "**macOS:** Apple silicon（https://magnitude.dev/api/installer?os=darwin&arch=arm64&package=dmg） · Intel（https://magnitude.dev/api/installer?os=darwin&arch=x64&package=dmg）",
+        "**Windows:** x64（https://magnitude.dev/api/installer?os=windows&arch=x64&package=windows-exe）",
+        "**Linux x64:** .deb（https://magnitude.dev/api/installer?os=linux&arch=x64&package=deb） · .rpm（https://magnitude.dev/api/installer?os=linux&arch=x64&package=rpm） · .pkg.tar.zst（https://magnitude.dev/api/installer?os=linux&arch=x64&package=pacman）",
+        "**Linux ARM64:** .deb（https://magnitude.dev/api/installer?os=linux&arch=arm64&package=deb） · .rpm（https://magnitude.dev/api/installer?os=linux&arch=arm64&package=rpm）",
+        "**Use your whole machine:** streams experts from RAM and SSD, not just your GPU"
+      ],
+      "readme_excerpt": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/brand/icon-dark.svg\">\n    <source media=\"(prefers-color-scheme: light)\" srcset=\"assets/brand/icon-light.svg\">\n    <img alt=\"Magnitude icon\" src=\"assets/brand/icon-light.svg\" width=\"120\">\n  </picture>\n</p>\n\n<h1 align=\"center\">Magnitude</h1>\n\n<p align=\"center\"><strong>Run powerful open models on the hardware you already own</strong></p>\n\n<p align=\"center\">\n  <a href=\"https://magnitude.dev/download\"><img src=\"https://img.shields.io/badge/-Download-gray?style=flat-square&labelColor=0369a1&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIuMjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTEyIDN2MTIiLz48cGF0aCBkPSJtNyAxMCA1IDUgNS01Ii8%2BPHBhdGggZD0iTTQgMTd2MmEyIDIgMCAwIDAgMiAyaDEyYTIgMiAwIDAgMCAyLTJ2LTIiLz48L3N2Zz4%3D\" alt=\"Download Magnitude\"></a>\n  <a href=\"https://docs.magnitude.dev\"><img src=\"https://img.shields.io/badge/%F0%9F%93%95-Docs-0369a1?style=flat-square&labelColor=0369a1&color=gray\" alt=\"Documentation\"></a>\n  <a href=\"h",
+      "_meta_source": "api"
+    },
+    {
+      "full_name": "mksglu/context-mode",
+      "html_url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "topics": [
+        "antigravity",
+        "claude",
+        "claude-code",
+        "claude-code-hooks",
+        "claude-code-plugins",
+        "claude-code-skill",
+        "codex",
+        "codex-cli",
+        "context-mode",
+        "copilot",
+        "cursor-plugin",
+        "kiro",
+        "mcp",
+        "mcp-server",
+        "mcp-tools",
+        "openclaw",
+        "opencode",
+        "pi-agent",
+        "skills",
+        "zed-extension"
+      ],
+      "stargazers_count": 35699,
+      "forks_count": 2448,
+      "open_issues_count": 12,
+      "arch_category": "AI Agent / 编排框架",
+      "features": [
+        "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+        "**The plugin is free forever.** Use it at home and at work, free of charge, under a source-available license.",
+        "**Runs on your machine.** The hooks, the sandbox and search run as local processes next to your agent.",
+        "**The plugin keeps your data on your machine.** Every index lives in `~/.context-mode`: one `context.db` per project.",
+        "**Zero telemetry.** The plugin keeps all usage data on your machine. Security and privacy lists each network call it makes.",
+        "**Works offline after install.** Sandbox runs, file indexing and search use local SQLite and your own runtimes."
+      ],
+      "readme_excerpt": "# Context Mode\n\n**A free, local plugin for 11 coding agents. It keeps tool output out of your agent's context window and keeps all usage data on your machine. The plugin is free forever.**\n\n[![npm downloads](https://img.shields.io/npm/dt/context-mode?label=npm%20downloads)](https://www.npmjs.com/package/context-mode) [![GitHub stars](https://img.shields.io/github/stars/mksglu/context-mode?style=flat&color=yellow)](https://github.com/mksglu/context-mode) [![Discord](https://img.shields.io/discord/1478479412700909750?label=Discord&logo=discord&color=5865f2)](https://discord.gg/DCN9jUgN5v) [![License: ELv2](https://img.shields.io/badge/License-ELv2-blue.svg)](LICENSE)\n\n**35K GitHub stars · 1.1M npm downloads** (read 2026-12-10, [stats.json](stats.json)) · on the Hacker News front page and GitHub Trending: [charts and sources](#adoption-stars-and-npm-downloads)\n\n> The Context Mode plugin is free and local, with its source open on GitHub. **Context Mode Gateway** is a separate hosted service with its own account and subscription. It takes the same idea from tool output to the whole conversation: Gateway Recall keeps long sessions searchable, and Gateway Memory shares what your agents le",
+      "_meta_source": "api"
+    },
+    {
+      "full_name": "forcedotcom/sf-skills",
+      "html_url": "https://github.com/forcedotcom/sf-skills",
+      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "language": "Python",
+      "topics": [],
+      "stargazers_count": 1259,
+      "forks_count": 425,
+      "open_issues_count": 88,
+      "arch_category": "AI Agent / 编排框架",
+      "features": [
+        "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+        "Salesforce marketplace manifest — available plugins, descriptions, and source paths",
+        "Salesforce Development plugin README — prerequisites, quick start, and component inventory",
+        "Salesforce Development plugin documentation（https://developer.salesforce.com/docs/platform/salesforce-skills-plugins/guide/salesforce-development-overview.html） — installation, project and org setup, workflows, and troubleshooting; use the plugin README for Codex-specific setup",
+        "Claude Code plugin documentation（https://code.claude.com/docs/en/plugins） — plugin components and how plugins work"
+      ],
+      "readme_excerpt": "# Salesforce Skills and Plugins Library\n\nThis repository provides Salesforce agent skills, plugins, and sample apps for building applications. It includes skills for Agentforce agents, Lightning apps, Flow, Apex, SOQL, Lightning Web Components (LWC), UI bundles, objects and fields, permission sets, and related areas. The [builder plugins](plugins/builder/) package skills with additional capabilities such as agents, hooks, commands, and Model Context Protocol (MCP) servers. Each client loads the components supported by that plugin's manifest.\n\nThe skills are contributed by Salesforce and the broader community. The skills library is optimized for Agentforce Vibes and can be used with any AI tool that supports skills. For guided Salesforce development, start with the [Salesforce Development plugin README](plugins/builder/salesforce-development/README.md) and the [Salesforce Development plugin documentation](https://developer.salesforce.com/docs/platform/salesforce-skills-plugins/guide/salesforce-development-overview.html).\n\n## See the development workflow\n\nGo from a natural-language request to an app deployed in Salesforce. These short demos\nwere recorded with Salesforce Development 2",
+      "_meta_source": "api"
+    },
+    {
+      "full_name": "NousResearch/hermes-agent",
+      "html_url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "ai-agent",
+        "ai-agents",
+        "anthropic",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "codex",
+        "hermes",
+        "hermes-agent",
+        "llm",
+        "nous-research",
+        "openai"
+      ],
+      "stargazers_count": 269950,
+      "forks_count": 61637,
+      "open_issues_count": 55136,
+      "arch_category": "AI Agent / 编排框架",
+      "features": [
+        "The agent that grows with you"
+      ],
+      "readme_excerpt": "<p align=\"center\">\n  <img src=\"assets/banner.png\" alt=\"Hermes Agent\" width=\"100%\">\n</p>\n\n# Hermes Agent ☤\n<p align=\"center\">\n  <a href=\"https://hermes-agent.nousresearch.com/\">Hermes Agent</a> | <a href=\"https://hermes-agent.nousresearch.com/\">Hermes Desktop</a>\n</p>\n<p align=\"center\">\n  <a href=\"https://hermes-agent.nousresearch.com/docs/\"><img src=\"https://img.shields.io/badge/Docs-hermes--agent.nousresearch.com-FFD700?style=for-the-badge\" alt=\"Documentation\"></a>\n  <a href=\"https://discord.gg/NousResearch\"><img src=\"https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white\" alt=\"Discord\"></a>\n  <a href=\"https://github.com/NousResearch/hermes-agent/blob/main/LICENSE\"><img src=\"https://img.shields.io/badge/License-MIT-green?style=for-the-badge\" alt=\"License: MIT\"></a>\n  <a href=\"https://nousresearch.com\"><img src=\"https://img.shields.io/badge/Built%20by-Nous%20Research-blueviolet?style=for-the-badge\" alt=\"Built by Nous Research\"></a>\n  <a href=\"README.zh-CN.md\"><img src=\"https://img.shields.io/badge/Lang-中文-red?style=for-the-badge\" alt=\"中文\"></a>\n  <a href=\"README.ur-pk.md\"><img src=\"https://img.shields.io/badge/Lang-اردو-green?style=for-the-badge",
+      "_meta_source": "api"
+    },
+    {
+      "full_name": "hindsightai/hindsight",
+      "html_url": "https://github.com/hindsightai/hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "language": "Python",
+      "topics": [
+        "agentic-ai",
+        "agents",
+        "ai-memory",
+        "memory"
+      ],
+      "stargazers_count": 69194,
+      "forks_count": 8331,
+      "open_issues_count": 203,
+      "arch_category": "AI Agent / 编排框架",
+      "features": [
+        "Hindsight: Agent Memory That Learns",
+        "Memory Performance & Accuracy",
+        "Quick Start — server · clients · platforms · embedded",
+        "Adding Hindsight to Your Agent — LLM Wrapper · integrations · coding agents · MCP",
+        "Core Concepts — memory types · retain / recall / reflect · observations · mental models & pages · decision models · banks",
+        "Use Cases"
+      ],
+      "readme_excerpt": "<div align=\"center\">\n\n![Hindsight Banner](./hindsight-docs/static/img/hindsight-github-banner.png)\n\n[Documentation](https://hindsight.ai/oss) • [Integrations](https://hindsight.ai/oss/integrations) • [Cookbook](https://hindsight.ai/oss/cookbook) • [Benchmarks](https://benchmarks.hindsight.ai/) • [Paper](https://arxiv.org/abs/2512.12818) • [Hindsight Cloud](https://ui.hindsight.ai)\n\n[![Release](https://github.com/hindsightai/hindsight/actions/workflows/release.yml/badge.svg)](https://github.com/hindsightai/hindsight/actions/workflows/release.yml)\n[![Version](https://img.shields.io/pypi/v/hindsight-api?logo=python&logoColor=white&label=version&color=blue)](https://pypi.org/project/hindsight-api/)\n[![PyPI Downloads](https://img.shields.io/pypi/dm/hindsight-client?logo=pypi&logoColor=white&label=PyPI&color=blue)](https://pypi.org/project/hindsight-client/)\n[![NPM Downloads](https://img.shields.io/npm/dm/%40vectorize-io%2Fhindsight-client?logo=npm&logoColor=white&label=NPM&color=blue)](https://www.npmjs.com/package/@vectorize-io/hindsight-client)\n[![Slack Community](https://img.shields.io/badge/Slack-Join%20Community-4A154B?logo=slack)](https://hindsight.ai/slack)\n[![License: MIT](https",
+      "_meta_source": "api"
+    }
+  ]
+}
