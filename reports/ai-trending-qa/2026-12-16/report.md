@@ -3,78 +3,76 @@
 ## AI 架构与趋势
 
 ### 今日结构分布（粗分类）
-- AI Agent / 编排框架: 5 个
-- RAG / 知识库: 1 个
+- AI Agent / 编排框架: 6 个
 
 ### 热门项目速览
 
-#### 1. BitterSecurity/Decepticon
-- 链接：https://github.com/BitterSecurity/Decepticon
+#### 1. openai/plugins
+- 链接：https://github.com/openai/plugins
 - 归类：AI Agent / 编排框架
-- Stars：15559
-- 主要语言：Python
-- Topics：agent, ai, ai-penetration-testing, autonomous-exploit-testing, cybersecurity, generative-ai, hacking, langchain, langgraph, llm, pentest, pentesting
+- Stars：9479
+- 主要语言：JavaScript
 - 项目特色（基于 description/README 片段的轻量提炼）：
-  - Autonomous Hacking Agent for Red Team
+  - OpenAI Plugins
+  - `plugins/figma` for `use_figma`, Code to Canvas, Code Connect, and design system rules
+  - `plugins/notion` for planning, research, meetings, and knowledge capture
+  - `plugins/build-ios-apps` for SwiftUI implementation, refactors, performance, and debugging
+  - `plugins/build-macos-apps` for macOS SwiftUI/AppKit workflows, build/run/debug loops, and packaging guidance
+  - `plugins/build-web-apps` for deployment, UI, payments, and database workflows
 
 #### 2. heygen-com/hyperframes
 - 链接：https://github.com/heygen-com/hyperframes
 - 归类：AI Agent / 编排框架
-- Stars：106402
+- Stars：107776
 - 主要语言：TypeScript
 - Topics：agent-skills, ai, ai-agents, ai-video, ai-video-editor, animation, claude-code, ffmpeg, gsap, html, html-to-video, mcp
 - 项目特色（基于 description/README 片段的轻量提炼）：
   - Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
 
-#### 3. NousResearch/hermes-agent
-- 链接：https://github.com/NousResearch/hermes-agent
+#### 3. shanraisshan/claude-code-best-practice
+- 链接：https://github.com/shanraisshan/claude-code-best-practice
 - 归类：AI Agent / 编排框架
-- Stars：272891
-- 主要语言：Python
-- Topics：ai, ai-agent, ai-agents, anthropic, chatgpt, claude, claude-code, codex, hermes, hermes-agent, llm, nous-research
+- Stars：70660
+- 主要语言：HTML
+- Topics：agentic-ai, agentic-coding, agentic-engineering, agentic-workflow, ai, ai-agents, anthropic, best-practices, boris, claude, claude-ai, claude-code
 - 项目特色（基于 description/README 片段的轻量提炼）：
-  - The agent that grows with you
+  - from vibe coding to agentic engineering - practice makes claude perfect
 
-#### 4. twobirdsfly/Hentai-Park
-- 链接：https://github.com/twobirdsfly/Hentai-Park
-- 归类：RAG / 知识库
-- Stars：17203
-- 主要语言：TypeScript
-- 项目特色（基于 description/README 片段的轻量提炼）：
-  - 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls
-  - **稳定版**：v0.15.6（https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.15.6）
-  - **体验版**：v0.17.1（https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.17.1）
-  - **Android 手机、Android 平板**：均可安装 Android 7.0+ APK，多数设备选 `arm64-v8a`。平板的大屏布局与交互仍在验证中。
-  - **iPhone、iPad**：iOS 或 iPadOS 15 及以上可试用，IPA 需签名后安装。
-  - **Windows**：按设备选择 x64 或 ARM64 安装程序或便携 ZIP。
-
-#### 5. obra/superpowers
-- 链接：https://github.com/obra/superpowers
+#### 4. mattpocock/skills
+- 链接：https://github.com/mattpocock/skills
 - 归类：AI Agent / 编排框架
-- Stars：338399
+- Stars：348961
 - 主要语言：Shell
-- Topics：ai, brainstorming, coding, obra, sdlc, skills, subagent-driven-development, superpowers
 - 项目特色（基于 description/README 片段的轻量提炼）：
-  - An agentic skills framework & software development methodology that works.
-  - How it works
-  - Commercial Services
-  - Getting Started
-  - Claude Code
-  - Antigravity
+  - Skills for Real Engineers. Straight from my .agents directory.
+  - Ask you which issue tracker you want to use (GitHub, GitLab, local files, or anything else you describe)
+  - Ask you what labels you apply to tickets when you triage them (`/triage` uses labels)
+  - Ask you where you want to save any docs we create
+  - `/grill-me` - for non-code uses
+  - `/grill-with-docs` - same as `/grill-me`, but adds more goodies (see below)
 
-#### 6. mksglu/context-mode
-- 链接：https://github.com/mksglu/context-mode
+#### 5. BitterSecurity/Decepticon
+- 链接：https://github.com/BitterSecurity/Decepticon
 - 归类：AI Agent / 编排框架
-- Stars：41049
-- 主要语言：JavaScript
-- Topics：antigravity, claude, claude-code, claude-code-hooks, claude-code-plugins, claude-code-skill, codex, codex-cli, context-mode, copilot, cursor-plugin, kiro
+- Stars：17157
+- 主要语言：Python
+- Topics：agent, ai, ai-penetration-testing, autonomous-exploit-testing, cybersecurity, generative-ai, hacking, langchain, langgraph, llm, pentest, pentesting
 - 项目特色（基于 description/README 片段的轻量提炼）：
-  - Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
-  - **The plugin is free forever.** Use it at home and at work, free of charge, under a source-available license.
-  - **Runs on your machine.** The hooks, the sandbox and search run as local processes next to your agent.
-  - **The plugin keeps your data on your machine.** Every index lives in `~/.context-mode`: one `context.db` per project.
-  - **Zero telemetry.** The plugin keeps all usage data on your machine. Security and privacy lists each network call it makes.
-  - **Works offline after install.** Sandbox runs, file indexing and search use local SQLite and your own runtimes.
+  - Autonomous Hacking Agent for Red Team
+
+#### 6. Zaneris/passenger
+- 链接：https://github.com/Zaneris/passenger
+- 归类：AI Agent / 编排框架
+- Stars：1658
+- 主要语言：C#
+- Topics：avalonia, csharp, debugger, dotnet, ide, mcp, profiler, roslyn
+- 项目特色（基于 description/README 片段的轻量提炼）：
+  - An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.
+  - **Step back debugging, on from the first session:** every program you debug records as it runs, so from any stop, an
+  - **A debugger with Hot Reload:** your edits put in the running program, the values methods returned, Smart Step Into,
+  - **CPU and memory profiling:** call trees, flame graphs, and heap snapshots compared.
+  - **DB Deck, for your databases:** SQLite, PostgreSQL, SQL Server, MySQL, MongoDB, Redis, DynamoDB, Azure's and AWS's
+  - **Designers and live trees:** a Windows Forms designer on Windows, drawn by Windows Forms itself, XAML previews for
 
 ## 对日常 QA 工作的工程化启发（如何测试此类架构）
 
@@ -93,14 +91,6 @@
 - 重点测：工具调用（tool/function calling）分支覆盖、状态机/工作流回滚、长链路超时与重试策略。
 - 用 Golang Ginkgo 做后端校验：对每个工具 API 做 contract test + 幂等性测试 + 权限边界测试。
 - 把关键对话流固化成“场景回放测试”：同一输入在固定依赖下输出必须稳定（snapshot / golden）。
-
-#### RAG / 知识库
-- 将“正确性”拆成：接口契约正确 + 业务规则正确 + 模型/提示词行为可控 + 观测性可追溯。
-- 默认把 LLM 视为“不确定的外部依赖”，用 Mock/录制回放/固定种子/评测集来把测试变成确定性。
-- 把可测性当作架构能力：强制结构化输出（JSON Schema）、明确错误码、全链路 trace_id。
-- 重点测：检索召回（Recall）与排序（Rank）——为每条问题准备‘期望命中文档集合’，做离线评测回归。
-- 把向量库当数据库测：索引构建一致性、增量写入正确性、冷热数据切换、延迟与容量压测。
-- 端到端测试要覆盖：空知识、知识过期、同义词、长文本截断、引用来源（citation）准确性。
 
 ### 3) Golang Ginkgo 后端校验：最小可用模板
 
