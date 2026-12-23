@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-23",
+  "since": "daily",
+  "top": 25,
+  "ai_top": 6,
+  "language": "",
+  "repos": [
+    {
+      "full_name": "NVIDIA/NOCA",
+      "html_url": "https://github.com/NVIDIA/NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "language": "Python",
+      "topics": [],
+      "stargazers_count": 9382,
+      "forks_count": 809,
+      "open_issues_count": 77,
+      "arch_category": "AI Agent / 编排框架",
+      "features": [
+        "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+        "**Security controls:** study how sandbox policies, credential separation and tool approvals constrain agent access and actions.",
+        "**Planning and execution:** investigate how agents turn natural-language goals into actions across graphical applications, browsers and shells.",
+        "**Model configurations:** compare models used for planning, execution and assessment.",
+        "**Task analysis:** inspect recorded actions, intermediate state and outcomes to study agent behavior and failure cases.",
+        "You or your automation run CLI commands. The CLI provisions a target VM (Multipass, or your own machine over SSH) and starts the computer, browser and terminal services on it."
+      ],
+      "readme_excerpt": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/readme/noca-dark.svg\">\n    <img src=\"docs/readme/noca-light.svg\" width=\"820\" alt=\"NVIDIA-Labs Open Computer Agent (NOCA)\">\n  </picture>\n</p>\n\n<h3 align=\"center\">Run AI agents across multiple desktops from one terminal.</h3>\n\n<p align=\"center\">\n  <a href=\"https://github.com/NVIDIA\"><img src=\"docs/readme/nvidia.svg\" alt=\"NVIDIA\"></a>\n  <a href=\"https://arxiv.org/abs/2612.29645\"><img src=\"docs/readme/arxiv.svg\" alt=\"arXiv 2612.29645\"></a>\n  <a href=\"https://arxiv.org/pdf/2612.29645\"><img src=\"docs/readme/paper.svg\" alt=\"NOCA paper (PDF)\"></a>\n  <a href=\"https://research.nvidia.com/ai-security/five-controls-help-keep-computer-use-agents-within-scope\"><img src=\"docs/readme/blog.svg\" alt=\"Blog NVIDIA\"></a>\n  <a href=\"LICENSE\"><img src=\"docs/readme/license.svg\" alt=\"License: Apache 2.0\"></a>\n</p>\n\n<p align=\"center\">\n  <strong>\n  <a href=\"https://nvidia-noca.docs.buildwithfern.com/noca/docs/overview\">Docs</a> &nbsp;·&nbsp;\n  <a href=\"https://nvidia-noca.docs.buildwithfern.com/noca/docs/quickstart\">Quick Start</a> &nbsp;·&nbsp;\n  <a href=\"docs/cli/README.md\">CLI Reference</a> &nbsp;·&nbsp;\n  <a href",
+      "_meta_source": "api"
+    },
+    {
+      "full_name": "deepseek-ai/3FS",
+      "html_url": "https://github.com/deepseek-ai/3FS",
+      "description": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
+      "language": "C++",
+      "topics": [
+        "ai-infra",
+        "distributed-file-system",
+        "erasure-coding",
+        "kvcache",
+        "rdma"
+      ],
+      "stargazers_count": 12253,
+      "forks_count": 1295,
+      "open_issues_count": 237,
+      "arch_category": "RAG / 知识库",
+      "features": [
+        "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+        "Performance and Usability",
+        "**Disaggregated Architecture**: Combines the throughput of thousands of SSDs and the network bandwidth of hundreds of storage nodes, enabling applications to access storage resources in a locality-oblivious manner.",
+        "**Strong Consistency**: Implements Chain Replication with Apportioned Queries (CRAQ) for strong consistency, making application code simple and easy to reason about.",
+        "**File Interfaces**: Develops stateless metadata services backed by a transactional key-value store (e.g., FoundationDB). The file interface is well known and used everywhere. There is no need to learn a new storage API.",
+        "**High-Performance I/O Interfaces**: Provides FUSE and USRBIO (user-space ring-based I/O) interfaces, as well as native filesystem and blob clients for applications that need direct access without a FUSE mount."
+      ],
+      "readme_excerpt": "# Fire-Flyer File System (3FS)\n\n[![License](https://img.shields.io/badge/LICENSE-MIT-blue.svg)](LICENSE)\n[![Paper](https://img.shields.io/badge/Paper-PDF-b31b1b.svg)](docs/3fs_paper.pdf)\n\n> [!NOTE]\n> Compared with `main`, this `vnext` branch adds **erasure coding (EC)** support and a dedicated **[KVCache client](src/client/kvcache/lib/README.md)**. Whereas KVCache was previously stored as regular files, the new client accesses the storage service directly via its chunk API.\n\nThe Fire-Flyer File System (3FS) is a high-performance distributed file system designed to address the challenges of AI training and inference workloads. It leverages modern SSDs and RDMA networks to provide a shared storage layer that simplifies development of distributed applications. Key features and benefits of 3FS include:\n\n- Performance and Usability\n  - **Disaggregated Architecture**: Combines the throughput of thousands of SSDs and the network bandwidth of hundreds of storage nodes, enabling applications to access storage resources in a locality-oblivious manner.\n  - **Strong Consistency**: Implements Chain Replication with Apportioned Queries (CRAQ) for strong consistency, making application code simpl",
+      "_meta_source": "api"
+    },
+    {
+      "full_name": "google/skills",
+      "html_url": "https://github.com/google/skills",
+      "description": "Agent Skills for Google products and technologies",
+      "language": "Python",
+      "topics": [
+        "google",
+        "googlecloud",
+        "skills"
+      ],
+      "stargazers_count": 26819,
+      "forks_count": 2234,
+      "open_issues_count": 57,
+      "arch_category": "AI Agent / 编排框架",
+      "features": [
+        "Agent Skills for Google products and technologies",
+        "**Getting started with Google Cloud**",
+        "**Authenticating and Authorizing to Google Cloud (IAM)**",
+        "**Google Cloud Recipe: Foundation Builder**",
+        "**Onboarding to Google Cloud**",
+        "**Multi-product solution skills**"
+      ],
+      "readme_excerpt": "# Agent Skills\n\n[![Install via skills.sh](https://img.shields.io/badge/skills.sh-install-green)](https://skills.sh/google/skills)\n\nThis repository contains [Agent Skills](https://agentskills.io/home) for Google\nproducts and technologies, including [Google Cloud](https://cloud.google.com).\n\n## Installation\n\n```bash\nnpx skills add google/skills\n```\n\nWhen prompted, select specific skills or all skills, the target agents to\nconfigure, and the installation scope (project or global).\n\nIf `npx` is not available in your environment, install\n[Node.js](https://nodejs.org/en/download), which includes `npm` and `npx`.\n\n## Updating Skills\n\nTo update previously installed skills to the latest versions, run the following\ncommand.\n\n```bash\nnpx skills update\n```\n\nThis command gives you an option to also remove obsolete skills.\n\n## Available Skills\n\n<!-- BEGIN SKILLS -->\n- **Getting started with Google Cloud**\n  - [**Authenticating and Authorizing to Google Cloud (IAM)**](./skills/cloud/google-cloud-recipe-auth)\n  - [**Google Cloud Recipe: Foundation Builder**](./skills/cloud/google-cloud-recipe-foundation-builder)\n  - [**Onboarding to Google Cloud**](./skills/cloud/google-cloud-recipe-onboarding)\n- ",
+      "_meta_source": "api"
+    },
+    {
+      "full_name": "sickn33/agentic-awesome-skills",
+      "html_url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "agentic-skills",
+        "ai-agent-skills",
+        "ai-agents",
+        "ai-coding",
+        "ai-workflows",
+        "antigravity",
+        "antigravity-skills",
+        "claude-code",
+        "claude-code-skills",
+        "codex-cli",
+        "codex-skills",
+        "cursor",
+        "cursor-skills",
+        "developer-tools",
+        "gemini-cli",
+        "gemini-skills",
+        "kiro",
+        "mcp",
+        "skill-library"
+      ],
+      "stargazers_count": 54318,
+      "forks_count": 7784,
+      "open_issues_count": 15,
+      "arch_category": "AI Agent / 编排框架",
+      "features": [
+        "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+        "**Browse the catalog**（https://aaskills.tech/core/） by topic or explore the full index on GitHub.",
+        "**Install individual skills** with GitHub CLI and pin them to a release.",
+        "**Choose skills for a project**（https://aaskills.tech/docs/choosing-agent-skills/） or compare writing and marketing workflows（https://aaskills.tech/docs/marketing-skills/）.",
+        "**Connect a remote MCP client**（https://aaskills.tech/aas-core/#remote） in Cursor, VS Code, Claude Code or Codex for read-only access to the full catalog. Official MCP Registry – AAS Core（https://registry.modelcontextprotocol.io/?q=io.github.sickn33%2Faas-core）",
+        "**Run AAS Core locally**（https://aaskills.tech/aas-core/#connect） with Codex（https://aaskills.tech/docs/codex-cli-skills/） or Claude Code（https://aaskills.tech/docs/claude-code-skills/）."
+      ],
+      "readme_excerpt": "<!-- registry-sync: version=23.1.0; skills=3913; stars=54158; updated_at=2026-12-22T18:16:44+00:00 -->\n# Agentic Awesome Skills | AI Skills & AAS Core\n\n<a href=\"https://www.star-history.com/sickn33/agentic-awesome-skills\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://api.star-history.com/badge?repo=sickn33/agentic-awesome-skills&amp;type=rank&amp;theme=dark\" /><source media=\"(prefers-color-scheme: light)\" srcset=\"https://api.star-history.com/badge?repo=sickn33/agentic-awesome-skills&amp;type=rank\" /><img width=\"32.25%\" alt=\"Agentic Awesome Skills global rank on Star History\" src=\"https://api.star-history.com/badge?repo=sickn33/agentic-awesome-skills&amp;type=rank\" /></picture></a>&#8201;<a href=\"assets/trending-global-2026-12-21.png\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/trending-global-dark.svg\" /><img width=\"32.25%\" alt=\"GitHub Trending daily, Global Peak #1 on December 21, 2026\" src=\"assets/trending-global-light.svg\" /></picture></a>&#8201;<a href=\"assets/trending-python-2026-12-21.png\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/trending-python-dark.svg\" /><img width=\"32.25%\" alt=\"GitHub Trending da",
+      "_meta_source": "api"
+    },
+    {
+      "full_name": "HKUDS/Vibe-Trading",
+      "html_url": "https://github.com/HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "language": "Python",
+      "topics": [
+        "ai-agent",
+        "algorithmic-trading",
+        "backtesting",
+        "fintech",
+        "llm",
+        "mcp",
+        "multi-agent",
+        "python",
+        "quantitative-finance",
+        "trading"
+      ],
+      "stargazers_count": 42612,
+      "forks_count": 6762,
+      "open_issues_count": 83,
+      "arch_category": "AI Agent / 编排框架",
+      "features": [
+        "\"Vibe-Trading: Your Personal Trading Agent\"",
+        "**2026-12-23** 🔎 **Find a previous answer even if you forgot the chat title.** Search message text from the sidebar or press Ctrl+K (⌘K on Mac). In a long chat, open **Jump to a question** beside the model picker, type a keyword and press Enter to go to the most recent matching question.",
+        "**Daily prices in chat.** When a lookup returns a complete, verified daily series, the chart shows the source, dates and first and last closing prices. It leaves out warm-up data and prices after the requested end date.",
+        "**Backtests and reports.** Fol"
+      ],
+      "readme_excerpt": "<p align=\"center\">\n  <b>English</b> | <a href=\"README_zh.md\">中文</a> | <a href=\"README_ja.md\">日本語</a> | <a href=\"README_ko.md\">한국어</a> | <a href=\"README_ar.md\">العربية</a> | <a href=\"README_es.md\">Español</a> | <a href=\"README_id.md\">Bahasa Indonesia</a>\n</p>\n\n<p align=\"center\">\n  <img src=\"assets/icon.png\" width=\"120\" alt=\"Vibe-Trading Logo\"/>\n</p>\n\n<h1 align=\"center\">Vibe-Trading: Your Personal Trading Agent</h1>\n\n<p align=\"center\">\n  <b>One Command to Empower Your Agent with Comprehensive Trading Capabilities</b>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://arxiv.org/abs/2611.24845\"><b>📄 Read the Technical Report</b>&nbsp; <img src=\"https://img.shields.io/badge/arXiv-2611.24845-B31B1B?style=flat&amp;logo=arxiv&amp;logoColor=white\" alt=\"arXiv: 2611.24845\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://x.com/Warren_Wu1\"><img src=\"https://img.shields.io/badge/Follow%20on%20X-Track%20the%20latest%20progress-000000?style=for-the-badge&amp;logo=x&amp;logoColor=white\" alt=\"Follow on X – Track the latest progress\"></a>\n  <a href=\"https://haozhewu.substack.com\"><img src=\"https://img.shields.io/badge/Substack-Market%20research%20written%20with%20Vibe--Trading-FF6719?style=for-the-badge&am",
+      "_meta_source": "api"
+    },
+    {
+      "full_name": "NVIDIA/garak",
+      "html_url": "https://github.com/NVIDIA/garak",
+      "description": "the LLM vulnerability scanner",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "llm-evaluation",
+        "llm-security",
+        "security-scanners",
+        "vulnerability-assessment"
+      ],
+      "stargazers_count": 12630,
+      "forks_count": 1883,
+      "open_issues_count": 729,
+      "arch_category": "AI Agent / 编排框架",
+      "features": [
+        "the LLM vulnerability scanner",
+        "generators（https://reference.garak.ai/en/latest/index_generators.html） connect `garak` to the system you're testing",
+        "probes（https://reference.garak.ai/en/latest/index_probes.html） send prompts designed to make it fail",
+        "detectors（https://reference.garak.ai/en/latest/index_detectors.html） check each response for the failure a probe is looking for",
+        "buffs（https://reference.garak.ai/en/latest/index_buffs.html） change prompts before they're sent, for example by encoding, paraphrasing or translating them",
+        "harnesses（https://reference.garak.ai/en/latest/index_harnesses.html） run probes and detectors together, and evaluators（https://reference.garak.ai/en/latest/index_evaluators.html） score the results"
+      ],
+      "readme_excerpt": "# garak, LLM vulnerability scanner\n\n*Generative AI Red-teaming & Assessment Kit*\n\n`garak` checks if an LLM-backed application can be made to fail in a way we don't want. It has more than 190 probes and growing, covering hallucination, data leakage, prompt injection, misinformation, toxicity generation, jailbreaks, and many other weaknesses. If you know `nmap` or `msf` / Metasploit Framework, garak does somewhat similar things.\n\n`garak` works with anything from a bare model to a full application with guardrails and tools around it. It combines static, dynamic, and adaptive probes.\n\n`garak`'s a free tool. We love developing it and are always interested in adding functionality to support applications. \n\n[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)\n[![Tests/Linux](https://github.com/NVIDIA/garak/actions/workflows/test_linux.yml/badge.svg)](https://github.com/NVIDIA/garak/actions/workflows/test_linux.yml)\n[![Tests/Windows](https://github.com/NVIDIA/garak/actions/workflows/test_windows.yml/badge.svg)](https://github.com/NVIDIA/garak/actions/workflows/test_windows.yml)\n[![Tests/OSX](https://github.com/NVIDIA/garak/actio",
+      "_meta_source": "api"
+    }
+  ]
+}
