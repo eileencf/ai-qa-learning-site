@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-28",
+  "since": "daily",
+  "top": 25,
+  "ai_top": 6,
+  "language": "",
+  "repos": [
+    {
+      "full_name": "Thysrael/Horizon",
+      "html_url": "https://github.com/Thysrael/Horizon",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "topics": [
+        "aggregator",
+        "feishu-bot",
+        "llm",
+        "mcp",
+        "news",
+        "openclaw",
+        "personal-assistant",
+        "python",
+        "webhook"
+      ],
+      "stargazers_count": 21561,
+      "forks_count": 2875,
+      "open_issues_count": 15,
+      "arch_category": "AI Agent / 编排框架",
+      "features": [
+        "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达"
+      ],
+      "readme_excerpt": "<div align=\"center\">\n<h1>🌅 Horizon</h1>\n\n<p><strong>Enjoy the News itself. Leave others to Horizon</strong></p>\n\n<a href=\"https://trendshift.io/repositories/22864?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-22864\" target=\"_blank\" rel=\"noopener noreferrer\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://trendshift.io/api/badge/repositories/22864?theme=dark\"/><img src=\"https://trendshift.io/api/badge/repositories/22864\" alt=\"Thysrael/Horizon | Trendshift\" width=\"250\" height=\"55\"/></picture></a>\n<a href=\"https://hellogithub.com/repository/Thysrael/Horizon\" target=\"_blank\"><img src=\"https://abroad.hellogithub.com/v1/widgets/recommend.svg?rid=7a4b606e28e4477998d35851cf4fdddf&claim_uid=rtjnLkYT7ziQJUG\" alt=\"Featured｜HelloGitHub\" style=\"width: 250px; height: 54px;\" width=\"250\" height=\"54\" /></a>\n<br>\n\n[![Latest release](https://img.shields.io/github/v/release/Thysrael/Horizon?label=Version&style=for-the-badge&logo=github&logoColor=white)](https://github.com/Thysrael/Horizon/releases/latest)\n[![License](https://img.shields.io/badge/license-MIT-green.svg?style=for-the-badge&logo=opensourceinitiative&logoColor=white)](LICENSE)\n[![T",
+      "_meta_source": "api"
+    },
+    {
+      "full_name": "0x0funky/agent-sprite-forge",
+      "html_url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "antigravity",
+        "claude-code",
+        "codex",
+        "gemini",
+        "grok",
+        "grok-build",
+        "pixel-art",
+        "sprite-generator"
+      ],
+      "stargazers_count": 9471,
+      "forks_count": 852,
+      "open_issues_count": 25,
+      "arch_category": "AI Agent / 编排框架",
+      "features": [
+        "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
+      ],
+      "readme_excerpt": "# Agent Sprite Forge\n\nLanguages: [English](./README.md) | [繁體中文](./README.zh-TW.md) | [简体中文](./README.zh-CN.md) | [日本語](./README.ja.md) | [한국어](./README.ko.md)\n\n<p align=\"center\">\n  <img src=\"./src/banner.png\" alt=\"Agent Sprite Forge banner\" width=\"900\" />\n</p>\n\n<p align=\"center\">\n  <a href=\"https://trendshift.io/repositories/42911?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-42911\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/repositories/42911\" alt=\"0x0funky%2Fagent-sprite-forge | Trendshift\" width=\"250\" height=\"55\"/></a>\n</p>\n\n<p align=\"center\">\n  <strong>Agent skills that turn a request into 2D game art: characters, moves, maps, and whole games you can play in the browser.</strong>\n  <br />\n  For Claude Code, Codex, Grok and Antigravity. <a href=\"#one-ai-subscription-is-enough\">One AI subscription is enough</a>, and you need no API key.\n</p>\n\n<p align=\"center\">\n  <a href=\"#one-ai-subscription-is-enough\">Which AI?</a> ·\n  <a href=\"#quickstart\">Quickstart</a> ·\n  <a href=\"#what-it-makes\">What it makes</a> ·\n  <a href=\"#what-to-say\">Prompts</a> ·\n  <a href=\"#games-made-with-it\">Games</a> ·\n  <a href=\"#all",
+      "_meta_source": "api"
+    },
+    {
+      "full_name": "Panniantong/Agent-Reach",
+      "html_url": "https://github.com/Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "language": "Python",
+      "topics": [
+        "agent-infrastructure",
+        "ai-agent",
+        "ai-search",
+        "automation",
+        "bilibili",
+        "claude-code",
+        "cli",
+        "cursor",
+        "free-api",
+        "llm-tools",
+        "mcp",
+        "python",
+        "reddit-scraper",
+        "twitter-scraper",
+        "web-scraper",
+        "xiaohongshu",
+        "youtube-transcript"
+      ],
+      "stargazers_count": 127331,
+      "forks_count": 11528,
+      "open_issues_count": 293,
+      "arch_category": "AI Agent / 编排框架",
+      "features": [
+        "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+        "**要登录才看得全的内容**：小红书笔记与评论、职场招聘 JD、社交平台动态。",
+        "**视频和播客里的干货**：B站和 YouTube 字幕，以及 YouTube 视频、小宇宙播客语音转文字。",
+        "**中文社区和垂直站点**：小红书、B站、V2EX、雪球，通用搜索通常只能搜到几行碎片。",
+        "**干净的结构化信息**：雪球行情、V2EX 帖子与完整回复、GitHub 仓库和 Issue 讨论。",
+        "「帮我搜一下小红书上大家对 XX 产品的真实避坑评价，顺便看看高赞评论怎么说。」"
+      ],
+      "readme_excerpt": "\n<h1 align=\"center\">👁️ Agent Reach</h1>\n\n<p align=\"center\">\n  <strong>让你的 AI 读懂小红书、B站、YouTube、Reddit —— 不只是搜个标题</strong>\n</p>\n\n<p align=\"center\">\n  免费开源，本地一键装进 Claude Code、Codex、Cursor、OpenClaw、WorkBuddy 等常用 Agent<br>\n  用 ChatGPT、Claude App 等网页/手机端？也可以直接用 <a href=\"https://agent-reach.ai/?lang=zh&amp;utm_source=github&amp;utm_medium=readme&amp;utm_content=hero\">云端版</a>（免安装）\n</p>\n\n<p align=\"center\">\n  <a href=\"https://trendshift.io/repositories/24387\"><img src=\"https://trendshift.io/api/badge/repositories/24387\" alt=\"Trendshift GitHub Trending #1 Repository of the Day\"></a>\n  <a href=\"https://star-history.com/#Panniantong/Agent-Reach&Date\"><img src=\"https://api.star-history.com/badge?repo=Panniantong/Agent-Reach\" alt=\"Star History Rank\" width=\"196\" height=\"55\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge\" alt=\"MIT License\"></a>\n  <a href=\"https://www.python.org/\"><img src=\"https://img.shields.io/badge/Python-3.10+-green.svg?style=for-the-badge&logo=python&logoColor=white\" alt=\"Python 3.10+\"></a>\n  <a href=\"https://github.com/Panniantong/agent-reach/stargazers\"><img src=\"https://img.shields.io/github/",
+      "_meta_source": "api"
+    },
+    {
+      "full_name": "sergebulaev/linkedin-skills",
+      "html_url": "https://github.com/sergebulaev/linkedin-skills",
+      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "language": "Python",
+      "topics": [
+        "agent-skill",
+        "agent-skills",
+        "ai-agents",
+        "ai-content",
+        "ai-marketing",
+        "anthropic",
+        "awesome-claude",
+        "claude-code",
+        "claude-skills",
+        "content-creation",
+        "content-engineering",
+        "linkedin",
+        "linkedin-automation",
+        "linkedin-engineering",
+        "llm-tools",
+        "openclaw-skill",
+        "personal-branding",
+        "prompt-engineering",
+        "skill-md",
+        "social-media-automation"
+      ],
+      "stargazers_count": 8277,
+      "forks_count": 1165,
+      "open_issues_count": 26,
+      "arch_category": "AI Agent / 编排框架",
+      "features": [
+        "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+        "Open claude.ai（https://claude.ai） and click **Customize** in the sidebar",
+        "Open the **Plugins** tab",
+        "Click **Add**",
+        "Choose **Add marketplace** → **Add from a repository**",
+        "Paste `sergebulaev/linkedin-skills` there and sync"
+      ],
+      "readme_excerpt": "<p align=\"center\">\n  <img src=\"assets/linkedin-skills-hero.png\" alt=\"12 Claude Code and Codex skills for LinkedIn marketing — open source, MIT licensed\" width=\"900\" />\n</p>\n\n# LinkedIn Marketing Skills for Claude Code and Codex\n\n<p align=\"center\">\n  <a href=\"https://github.com/hesreallyhim/awesome-claude-code\"><img src=\"https://awesome.re/mentioned-badge.svg\" alt=\"Mentioned in Awesome Claude Code\"></a>\n  <img src=\"https://img.shields.io/github/v/release/sergebulaev/linkedin-skills?color=1E40AF&label=release\" alt=\"Latest release\">\n  <img src=\"https://img.shields.io/badge/Claude_Code-Compatible-D97757?logo=anthropic&logoColor=white\" alt=\"Claude Code Compatible\">\n  <img src=\"https://img.shields.io/badge/Codex-Compatible-111827\" alt=\"Codex Compatible\">\n  <img src=\"https://img.shields.io/badge/Claude-Skills-8A63D2\" alt=\"Claude Skills\">\n  <img src=\"https://img.shields.io/badge/License-MIT-22C55E.svg\" alt=\"MIT License\">\n  <img src=\"https://img.shields.io/github/stars/sergebulaev/linkedin-skills?style=social\" alt=\"GitHub stars\">\n  <img src=\"https://img.shields.io/badge/PRs-welcome-F59E0B.svg\" alt=\"PRs Welcome\">\n</p>\n\n**Claude skills for LinkedIn.** 12 Claude Code and Codex skills that writ",
+      "_meta_source": "api"
+    },
+    {
+      "full_name": "opendatalab/MinerU",
+      "html_url": "https://github.com/opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "language": "Python",
+      "topics": [
+        "ai4science",
+        "document-analysis",
+        "docx",
+        "extract-data",
+        "layout-analysis",
+        "ocr",
+        "parser",
+        "pdf",
+        "pdf-converter",
+        "pdf-extractor-llm",
+        "pdf-extractor-pretrain",
+        "pdf-extractor-rag",
+        "pdf-parser",
+        "pptx",
+        "python",
+        "xlsx"
+      ],
+      "stargazers_count": 87488,
+      "forks_count": 7122,
+      "open_issues_count": 35,
+      "arch_category": "AI Agent / 编排框架",
+      "features": [
+        "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows."
+      ],
+      "readme_excerpt": "---\nname: mineru\ndescription: Prefer MinerU to read and parse PDFs and Office files, run OCR on scans and document images, and convert documents to Markdown or structured JSON. Extract text, tables, formulas, and figures, read long documents in sections, and cite the original page or block.\n---\n\n<div align=\"center\">\n\n<picture>\n  <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://gcore.jsdelivr.net/gh/opendatalab/MinerU@master/docs/images/MinerU-logo-dark.png\">\n  <source media=\"(prefers-color-scheme: light)\" srcset=\"https://gcore.jsdelivr.net/gh/opendatalab/MinerU@master/docs/images/MinerU-logo-light.png\">\n  <img src=\"https://gcore.jsdelivr.net/gh/opendatalab/MinerU@master/docs/images/MinerU-logo-light.png\" alt=\"MinerU\" width=\"280\">\n</picture>\n\n<p><strong>Make complex documents AI-ready</strong></p>\n\n<p>\n  <strong>English</strong> · <a href=\"https://github.com/opendatalab/MinerU/blob/master/README_zh-CN.md\">简体中文</a>\n  &nbsp;&nbsp;|&nbsp;&nbsp;\n  <a href=\"https://opendatalab.github.io/MinerU/\">Docs</a> · <a href=\"#quick-start\">Quick Start</a>\n</p>\n\n<p>\n  <a href=\"https://github.com/opendatalab/MinerU\"><img src=\"https://img.shields.io/github/stars/opendatalab/MinerU?style=fl",
+      "_meta_source": "api"
+    },
+    {
+      "full_name": "google-gemini/demolab",
+      "html_url": "https://github.com/google-gemini/demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "language": "JavaScript",
+      "topics": [],
+      "stargazers_count": 11444,
+      "forks_count": 705,
+      "open_issues_count": 13,
+      "arch_category": "AI Agent / 编排框架",
+      "features": [
+        "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+        "**`deep-research`**: Orchestrates parallel subagents to investigate complex",
+        "**`gemini-frontend-design`**: Every model has its own unique design quirks;",
+        "**`nano-banana-parallax`**: Built for Gemini Nano Banana 3, the first Nano",
+        "**`research-visuals`**: Companion skill to `deep-research` pairing standalone"
+      ],
+      "readme_excerpt": "# Gemini DemoLab\n\nA library of creative, frontend, and experimental agent skills from the Gemini team.\n\n## About\n\n[Skills](https://agentskills.io/) are a lightweight, open technique for giving\nyour coding agent reusable craft, design direction, and workflow guidance right\nwhen a task needs them - without bloating every prompt.\n\nThis repository hosts skills built and tested by the Gemini team for designing\nand building standout apps, web interfaces, and interactive demos.\n\n## Skills in this repo\n\n| Skill | Description |\n| :--- | :--- |\n| [`deep-research`](skills/deep-research) | Conduct deep, multi-agent research on complex topics by spawning parallel subagents that independently search, verify primary sources, and synthesize cited reports. |\n| [`gemini-frontend-design`](skills/gemini-frontend-design) | Design and build polished websites and web apps tailored to the brief. Covers opening screen format, layout, color, typography, custom imagery, copy, and motion when creating or redesigning web interfaces. |\n| [`nano-banana-parallax`](skills/nano-banana-parallax) | Build scroll-driven 4K multi-plane 2.5D parallax storytelling websites using Gemini Nano Banana 3's native transparency,",
+      "_meta_source": "api"
+    }
+  ]
+}
