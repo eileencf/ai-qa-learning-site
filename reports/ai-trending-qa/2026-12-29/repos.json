@@ -1,0 +1,174 @@
+{
+  "date": "2026-12-29",
+  "since": "daily",
+  "top": 25,
+  "ai_top": 6,
+  "language": "",
+  "repos": [
+    {
+      "full_name": "0x0funky/agent-sprite-forge",
+      "html_url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "antigravity",
+        "claude-code",
+        "codex",
+        "gemini",
+        "grok",
+        "grok-build",
+        "pixel-art",
+        "sprite-generator"
+      ],
+      "stargazers_count": 11479,
+      "forks_count": 958,
+      "open_issues_count": 16,
+      "arch_category": "AI Agent / 编排框架",
+      "features": [
+        "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
+      ],
+      "readme_excerpt": "# Agent Sprite Forge\n\nLanguages: [English](./README.md) | [繁體中文](./README.zh-TW.md) | [简体中文](./README.zh-CN.md) | [日本語](./README.ja.md) | [한국어](./README.ko.md)\n\n<p align=\"center\">\n  <img src=\"./src/banner.png\" alt=\"Agent Sprite Forge banner\" width=\"900\" />\n</p>\n\n<p align=\"center\">\n  <a href=\"https://trendshift.io/repositories/42911?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-42911\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/repositories/42911\" alt=\"0x0funky%2Fagent-sprite-forge | Trendshift\" width=\"250\" height=\"55\"/></a>\n</p>\n\n<p align=\"center\">\n  <strong>Agent skills that turn a request into 2D game art: characters, moves, maps, and whole games you can play in the browser.</strong>\n  <br />\n  For Claude Code, Codex, Grok and Antigravity. <a href=\"#one-ai-subscription-is-enough\">One AI subscription is enough</a>, and you need no API key.\n</p>\n\n<p align=\"center\">\n  <a href=\"#one-ai-subscription-is-enough\">Which AI?</a> ·\n  <a href=\"#quickstart\">Quickstart</a> ·\n  <a href=\"#what-it-makes\">What it makes</a> ·\n  <a href=\"#what-to-say\">Prompts</a> ·\n  <a href=\"#games-made-with-it\">Games</a> ·\n  <a href=\"#all",
+      "_meta_source": "api"
+    },
+    {
+      "full_name": "Thysrael/Horizon",
+      "html_url": "https://github.com/Thysrael/Horizon",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "topics": [
+        "aggregator",
+        "feishu-bot",
+        "llm",
+        "mcp",
+        "news",
+        "openclaw",
+        "personal-assistant",
+        "python",
+        "webhook"
+      ],
+      "stargazers_count": 23008,
+      "forks_count": 2993,
+      "open_issues_count": 37,
+      "arch_category": "AI Agent / 编排框架",
+      "features": [
+        "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达"
+      ],
+      "readme_excerpt": "<div align=\"center\">\n<h1>🌅 Horizon</h1>\n\n<p><strong>Enjoy the News itself. Leave others to Horizon</strong></p>\n\n<a href=\"https://trendshift.io/repositories/22864?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-22864\" target=\"_blank\" rel=\"noopener noreferrer\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://trendshift.io/api/badge/repositories/22864?theme=dark\"/><img src=\"https://trendshift.io/api/badge/repositories/22864\" alt=\"Thysrael/Horizon | Trendshift\" width=\"250\" height=\"55\"/></picture></a>\n<a href=\"https://trendoday.com/github/trending/weekly/2026/12/28?entry=%2FThysrael%2FHorizon#entry-%2FThysrael%2FHorizon\" target=\"_blank\" rel=\"noopener noreferrer\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://trendoday.com/badge/github/repo/thysrael/horizon.svg?v=rank-history-4&amp;source=github-trending-weekly&amp;date=2026-12-28&amp;theme=dark\"/><img src=\"https://trendoday.com/badge/github/repo/thysrael/horizon.svg?v=rank-history-4&amp;source=github-trending-weekly&amp;date=2026-12-28\" alt=\"GitHub Trending Weekly #1 · Dec 28, 2026\" width=\"264\" height=\"54\"/></picture></a>\n<a href=\"https://hellogithub.com/rep",
+      "_meta_source": "api"
+    },
+    {
+      "full_name": "thisnick/agent-wechat",
+      "html_url": "https://github.com/thisnick/agent-wechat",
+      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "language": "Rust",
+      "topics": [],
+      "stargazers_count": 4278,
+      "forks_count": 1842,
+      "open_issues_count": 73,
+      "arch_category": "AI Agent / 编排框架",
+      "features": [
+        "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+        "**No official app or RPA.** Talks to WeChat directly in Rust — no GUI clicking, accessibility scraping, VNC containers, or Windows DLL/memory hooks that break on client updates.",
+        "**Complete API and CLI access to your WeChat account.** Covers everyday WeChat features end to end: DMs, groups, original photos & video, voice notes, Channels, stickers, voice & video calls, Moments, Favorites, transfers, and contact privacy.",
+        "**Feature parity for automation.** Desktop app, `wx` CLI, HTTP/WebSocket API, and the OpenClaw plugin all share one backend — adding finer control for scripts and agents (JSON CLI, event streams, scoped API tokens, headless media calls, offline profile reads).",
+        "**Compatible with official Linux profiles.** Reads and writes supported WeChat for Linux profiles in place (while the official app is closed), or runs standalone.",
+        "**Embeddable in Rust, WebAssembly, and Node.js.** Need full low-level control? Use the pure-Rust, `wasm32`-compatible `wechat-protocol` crate directly in Node.js/WebAssembly or your own native app without running a daemon."
+      ],
+      "readme_excerpt": "# Agent WeChat\n\nEnglish | [简体中文](README.zh-CN.md)\n\n<a href=\"https://trendshift.io/repositories/202471\"><img src=\"https://trendshift.io/api/badge/repositories/202471\" alt=\"thisnick/agent-wechat on Trendshift\" width=\"250\" height=\"55\"></a>\n\n**Open source WeChat client alternative for desktop, AI agents, and automation.**\n\n开源微信客户端：支持桌面端、命令行（CLI）、HTTP API 与 OpenClaw AI 智能体，无需运行官方微信。\n\nUse WeChat as a native desktop app, from the terminal or HTTP API, or through an AI agent — without running the official WeChat app. Based on the official WeChat for Linux implementation, Agent WeChat aims to bring full WeChat client features to desktop, CLI, API, and your AI agent.\n\n[Get started](#get-started) · [Why Agent WeChat](#why-agent-wechat) · [Features](#whats-supported) · [OpenClaw](#openclaw) · [Documentation](https://thisnick.github.io/agent-wechat/) · [Downloads](https://github.com/thisnick/agent-wechat/releases)\n\n## See it in action\n\nhttps://github.com/user-attachments/assets/62a60a63-18c3-40c0-a450-31c80e4d6070\n\nOfficial WeChat client chatting with Agent WeChat.\n\n![Agent WeChat desktop client showing quoted replies and photo sharing; other chats are blurred](docs/public/demo/desktop.jpg)\n\n##",
+      "_meta_source": "api"
+    },
+    {
+      "full_name": "BitterSecurity/Decepticon",
+      "html_url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "topics": [
+        "agent",
+        "ai",
+        "ai-penetration-testing",
+        "aof",
+        "autonomous-exploit-testing",
+        "cybersecurity",
+        "generative-ai",
+        "hacking",
+        "langchain",
+        "langgraph",
+        "llm",
+        "pentest",
+        "pentesting"
+      ],
+      "stargazers_count": 28782,
+      "forks_count": 5065,
+      "open_issues_count": 106,
+      "arch_category": "AI Agent / 编排框架",
+      "features": [
+        "Autonomous Hacking Agent for Red Team"
+      ],
+      "readme_excerpt": "<a href=\"README.md\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://img.shields.io/badge/Language-English-blue?style=for-the-badge&amp;labelColor=30363d\"/>\n    <img src=\"https://img.shields.io/badge/Language-English-blue?style=for-the-badge\" alt=\"English\"/>\n  </picture>\n</a>\n<a href=\"README_KO.md\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://img.shields.io/badge/Language-한국어-red?style=for-the-badge&amp;labelColor=30363d\"/>\n    <img src=\"https://img.shields.io/badge/Language-한국어-red?style=for-the-badge\" alt=\"한국어\"/>\n  </picture>\n</a>\n<a href=\"README_TR.md\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://img.shields.io/badge/Language-Türkçe-teal?style=for-the-badge&amp;labelColor=30363d\"/>\n    <img src=\"https://img.shields.io/badge/Language-Türkçe-teal?style=for-the-badge\" alt=\"Türkçe\"/>\n  </picture>\n</a>\n<a href=\"https://zdoc.app/de/BitterSecurity/Decepticon\" title=\"Deutsch — external automatic translation\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://img.shields.io/badge/Language-Deutsch-B8860B?style=for-the-badge&amp;labelColor=30363d\"/>\n    <img src=\"https:",
+      "_meta_source": "api"
+    },
+    {
+      "full_name": "lusor-ai/lusor",
+      "html_url": "https://github.com/lusor-ai/lusor",
+      "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+      "language": "TypeScript",
+      "topics": [
+        "android",
+        "android-automation",
+        "blood",
+        "herdr-layout",
+        "herdr-mod",
+        "ios-automation",
+        "iphone",
+        "mobile-automation",
+        "phone-agent",
+        "phone-use"
+      ],
+      "stargazers_count": 2833,
+      "forks_count": 413,
+      "open_issues_count": 14,
+      "arch_category": "AI Agent / 编排框架",
+      "features": [
+        "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+        "**Local Android CLI.** Run `npx lusor-ai` over Wi-Fi (`adb connect` or Wireless Debugging), USB `adb`, or an Android Emulator with no Mac and no Lusor account.",
+        "**Local iPhone CLI.** Running `npx lusor-ai` locally on iPhone requires a Mac with Xcode to run the Lusor WebDriverAgent runner over an isolated tunnel (`--wda-url`), USB `iproxy`, or an iOS Simulator.",
+        "**Personal iPhone pairing on iOS 27.** The TestFlight beta app pairs an iPhone over Wi-Fi without a computer and requires a Lusor account. On iOS 17 to 26, pair through Lusor for Mac.",
+        "**Lusor Cloud Phones.** Hosted Cloud Android phones ($40/month per phone) need no local hardware and require a Lusor account and plan.",
+        "**Opt-in local recordings.** Local CLI runs record video only when you pass `--record` and save `recording.mp4` and `steps.json` on your machine."
+      ],
+      "readme_excerpt": "[![Lusor: Bring agents to mobile. Real Cloud iPhones and Androids. Open Source.](.github/assets/lusor-readme-header.png)](https://data.lusor.ai/demos/lusor-snapmotion-1080p60.mp4)\n\n<p align=\"center\">\n  <a href=\"https://data.lusor.ai/demos/lusor-snapmotion-1080p60.mp4\"><strong>Watch the product video</strong></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://docs.lusor.ai\"><img src=\"https://badgen.net/badge/docs/docs.lusor.ai/111111\" alt=\"Docs\"></a>\n  <a href=\"https://www.npmjs.com/package/@lusor/sdk\"><img src=\"https://badgen.net/npm/v/@lusor/sdk?color=111111&label=%40lusor%2Fsdk\" alt=\"@lusor/sdk on npm\"></a>\n  <a href=\"https://www.npmjs.com/package/lusor-ai\"><img src=\"https://badgen.net/npm/v/lusor-ai?color=111111&label=lusor-ai\" alt=\"lusor-ai on npm\"></a>\n  <a href=\"NOTICE\"><img src=\"https://badgen.net/badge/license/MIT/111111\" alt=\"MIT license\"></a>\n  <a href=\"https://github.com/lusor-ai/lusor\"><img src=\"https://badgen.net/github/stars/lusor-ai/lusor?color=111111&label=stars\" alt=\"GitHub stars\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://x.com/lusor_ai\"><img src=\"https://img.shields.io/badge/Follow%20on%20X-000000?style=for-the-badge&logo=x&logoColor=white\" alt=\"Follow on X\"><",
+      "_meta_source": "api"
+    },
+    {
+      "full_name": "yushui2022/Moltskin-Browser",
+      "html_url": "https://github.com/yushui2022/Moltskin-Browser",
+      "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+      "language": "Python",
+      "topics": [
+        "ai-agent",
+        "anti-detect-browser",
+        "browser-automation",
+        "claude-code",
+        "fingerprint-browser",
+        "mcp",
+        "mcp-server",
+        "multi-profile"
+      ],
+      "stargazers_count": 1875,
+      "forks_count": 296,
+      "open_issues_count": 8,
+      "arch_category": "AI Agent / 编排框架",
+      "features": [
+        "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+        "**C++ Kernel Fingerprint Isolation**: Built on Chromium `159.0.8154.113` with 10 orthogonal C++ patches (`41/41` native capability probes) — per-window OS/GPU/screen/font/Canvas/WebAudio profiles, coherent random hardware sampling without replacement, and WebRTC leak protection (while keeping the optional Personal Browser 100% native).",
+        "**Smart Proxy Pool, Pre-Proxy Chaining & Geo-Alignment**: Paste `SOCKS5` / `HTTP(S)` links, vendor `curl` commands, Clash/Mihomo `listeners:` YAML, or port ranges (`127.0.0.1:42001-42020`) directly; supports custom pre-proxy chaining (e.g. local Clash → residential IP without TUN/system proxy), dynamic IP rotation URLs, exit-IP duplicate warnings, and automatic timezone/language alignment.",
+        "**Zero-Extension Native Chrome Translate**: Built-in address-bar and right-click full-page translation (**Replace** or **Bilingual** view) with local SQLite caching, routed strictly through each window's bound proxy without altering `navigator.language` or `Accept-Language`.",
+        "**Batch Operations & 1-Click Migration**: Batch proxy/tag/startup/cache tools, extension auto-mount, local encrypted credential Vault with 2FA TOTP autofill, multi-window Synchronizer, Excel/CSV/AdsPower/BitBrowser import, and AdsPower / BitBrowser Local API compatibility bridges.",
+        "**Built-In & External AI Control**: Multi-provider API switcher (`Import API-Key`) and Side Agent with human-approval gates for sensitive actions, plus `moltskin-browser` CLI, `moltskin-mcp`, and 3-line Playwright / `browser-use` / Stagehand CDP integration."
+      ],
+      "readme_excerpt": "<div align=\"center\">\n\n<picture>\n  <img src=\"docs/logo-wordmark.svg\" width=\"280\" alt=\"Moltskin\">\n</picture>\n\n### Open-Source Anti-Detect Fingerprint Browser for Multi-Account & AI Agents\n\n<p>\n  <a href=\"https://trendshift.io/repositories/400561?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-400561\" target=\"_blank\" rel=\"noopener noreferrer\">\n    <picture>\n      <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://trendshift.io/api/badge/repositories/400561?theme=dark\">\n      <img src=\"https://trendshift.io/api/badge/repositories/400561\" alt=\"yushui2022/Moltskin-Browser | Trendshift\" width=\"250\" height=\"55\">\n    </picture>\n  </a>\n</p>\n\n<p>\n  <a href=\"https://moltskin.org/en/\"><img src=\"https://img.shields.io/badge/Website-moltskin.org-10b981?style=flat-square\" alt=\"Official Website\"></a>\n  <a href=\"https://github.com/yushui2022/Moltskin-Browser/releases/tag/v1.0.20\"><img src=\"https://img.shields.io/badge/Release-v1.0.20-2563eb?style=flat-square\" alt=\"Release v1.0.20\"></a>\n  <img src=\"https://img.shields.io/badge/Chromium-159.0.8154.113-0f172a?style=flat-square\" alt=\"Chromium 159.0.8154.113\">\n  <img src=\"https://img.shields.io/badge/OS-macOS_",
+      "_meta_source": "api"
+    }
+  ]
+}
